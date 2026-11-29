@@ -1,27 +1,27 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="cs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.open-meteo.com; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="theme-color" content="#37383c">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Kdy dnes běžet, jak rychle a co na sebe – podle počasí a tvé výkonnosti.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PODPRAHEM">
+<meta name="format-detection" content="telephone=no">
 <title>PODPRAHEM – Denní poradce</title>
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="ikona-192.png">
-<style>
-  html,body{margin:0;height:100%;background:#26272a;color:#fff;font-family:Arial,sans-serif}
-  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px;box-sizing:border-box;text-align:center}
-  img{width:120px;height:120px;border-radius:24px}
-  h1{margin:0;font-weight:900;text-transform:uppercase;letter-spacing:.02em;font-size:28px}
-  p{margin:0;color:#b4b6ba;max-width:28em;line-height:1.5}
-  svg{width:220px;height:16px}
-</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikony/ikona-192.png" type="image/png">
+<link rel="apple-touch-icon" href="ikony/apple-touch-icon.png">
+<link rel="preload" href="pisma/archivo-narrow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aplikace.css?v=85133c47fd">
+<script type="module" src="aplikace.js?v=85133c47fd"></script>
 </head>
 <body>
-<main>
-  <img src="ikona-192.png" alt="">
-  <h1>Denní poradce</h1>
-  <svg viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0,14 L200,14 C300,14 360,10 400,2" fill="none" stroke="#f34825" stroke-width="2.5"/></svg>
-  <p>Kdy dnes běžet, jak rychle a co na sebe. Aplikace se právě staví – brzy tady bude.</p>
-</main>
+<petr-poradce rezim="aplikace"></petr-poradce>
+<noscript><p class="bez-js">PODPRAHEM – Denní poradce: zapni JavaScript. / Please enable JavaScript.</p></noscript>
 </body>
 </html>

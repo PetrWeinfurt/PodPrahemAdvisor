@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "PODPRAHEM – Denní poradce",
+  "short_name": "PODPRAHEM",
+  "description": "Kdy dnes běžet, jak rychle a co na sebe – podle počasí a tvé výkonnosti.",
+  "lang": "cs",
+  "dir": "ltr",
+  "start_url": "./?zdroj=plocha",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#37383c",
+  "background_color": "#26272a",
+  "categories": [
+    "sports",
+    "health",
+    "weather"
+  ],
+  "icons": [
+    {
+      "src": "ikony/ikona-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikony/ikona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikony/ikona-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
