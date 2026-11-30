@@ -11,9 +11,9 @@
 /* Skořápka aplikace na ploše: celá obrazovka, safe areas, pruhy instalace a aktualizace (světlý DOM ve slotu „lista“). */
 html, body { margin: 0; height: 100%; background: #37383c; overscroll-behavior: none; }
 body { overflow: hidden; font-family: "Archivo", Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
-petr-poradce { display: block; height: 100vh; height: 100dvh; }
-petr-poradce:not(:defined) { background: #f4f4f5; }
-@media (prefers-color-scheme: dark) { petr-poradce:not(:defined) { background: #1d1e21; } }
+denni-poradce { display: block; height: 100vh; height: 100dvh; }
+denni-poradce:not(:defined) { background: #f4f4f5; }
+@media (prefers-color-scheme: dark) { denni-poradce:not(:defined) { background: #1d1e21; } }
 .bez-js { color: #fff; padding: 24px; }
 .pruh { display: flex; align-items: center; gap: 8px; margin: 0; padding: 8px 8px 8px max(14px, env(safe-area-inset-left, 0px)); background: #26272a; color: #fff; font-size: 14px; line-height: 1.35; border-top: 3px solid #f34825; }
 .pruh p { margin: 0; flex: 1; }
