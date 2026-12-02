@@ -35,5 +35,43 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dnes",
+      "short_name": "Dnes",
+      "url": "./?zdroj=zkratka&zkratka=dnes",
+      "icons": [
+        {
+          "src": "ikony/ikona-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Zítra",
+      "short_name": "Zítra",
+      "url": "./?zdroj=zkratka&zkratka=zitra",
+      "icons": [
+        {
+          "src": "ikony/ikona-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Sdílet dnešek",
+      "short_name": "Sdílet",
+      "url": "./?zdroj=zkratka&zkratka=sdilet",
+      "icons": [
+        {
+          "src": "ikony/ikona-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
